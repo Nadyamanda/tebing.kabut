@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts aesthetic -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Ekspedisi di Tebing Batu Hideung 𓇼⋆</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="detail.html">Detail Medan</a></li>
+        <li><a href="foto.html" class="active">Foto</a></li>
+        <li><a href="lokasi.html">Lokasi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Intro -->
+    <section class="intro">
+      <h2>Tebing Batu Hideung ⊹ ࣪ ﹏𓊝﹏𓂁﹏⊹ ࣪ ˖</h2>
+      <p><b>
+        Tebing Batu Hideung bukan sekadar destinasi panjat tebing biasa. Di sini, setiap tiupan angin laut 💨 
+        dan suara deburan ombak.  
+        Lokasi ini adalah tempat sempurna untuk melatih keberanian, kerja sama tim, serta ketahanan fisik.  
+        Alam yang indah berpadu dengan tantangan nyata, menciptakan pengalaman yang tak terlupakan.  
+      </p></b>
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights">
+        <section>
+            <h2>Pantai Batu Hideung 🫧𓇼𓏲*ੈ✩‧₊˚🎐</h2>
+            <p><b>
+                Selain destinasi panjat, terdapat pula destinasi pantai, yaitu Pantai Batu Hideung, Pantai Batu Hideung di Pandeglang adalah destinasi alam yang menyuguhkan suasana berbeda dari pantai-umumnya. Terletak di Desa Tanjungjaya, Kecamatan Panimbang, pantai ini terkenal akan bebatuan berwarna hitam pekat yang membentang di tepi pantai, menciptakan kontras yang tajam antara batu hitam, laut biru, dan langit. Keunikan tersebut membuat setiap pengunjung terpesona, terutama saat senja ketika matahari perlahan tenggelam membiaskan cahaya yang memperjelas tekstur batu dan mencipta siluet yang dramatis.
+            </p></b>
+          </section>
+          
+          <div class="divider"></div>
+          
+          <section>
+            <h2>👋 Selamat Datang, Penjelajah!</h2>
+            <p><b>
+              Rasain serunya naik tebing tinggi, lihat pemandangan pantai luas, terus rehat sebentar 
+              di bawah pepohonan sambil nikmatin suara burung.  
+              Ini bukan cuma liburan, tapi petualangan yang bakal ngasih cerita unik 𓆩♡𓆪
+            </p></b>
+            <a href="detail.html" class="btn">Mulai Petualangan 🚀</a>
+          </section>
+          
+<br><br><br>
+
+<audio autoplay id="bgm" src="audio/video6233470668738928900.mp3" loop></audio>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const bgm = document.getElementById("bgm");
+    
+      document.body.addEventListener("click", () => {
+        bgm.muted = false; // unmute saat klik
+        bgm.play().then(() => {
+          console.log("Musik berhasil diputar!");
+        }).catch((err) => {
+          console.error("Gagal play:", err);
+        });
+      }, { once: true });
+    });
+    </script>
+
+        <footer>
+            <p>© 2025 Anggota Muda Mapala Benteng Alam angkatan Tebing Kabut</p>
+          </footer>
+        
+          <script src="script.js"></script>
+        </body>
+        </html>
+        

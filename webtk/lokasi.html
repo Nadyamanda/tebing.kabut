@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokasi - Moana Style</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Lokasi 🫧🪸</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="detail.html">Detail Medan</a></li>
+        <li><a href="foto.html" class="active">Foto</a></li>
+        <li><a href="lokasi.html" class="active">Lokasi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Lokasi Tebing Batu Hideung</h2>
+      <p><b><i>
+        Tebing ini terletak di pesisir pantai dengan akses melalui jalan setapak yang cukup menantang.  
+        Untuk mencapai lokasi, pengunjung biasanya harus berjalan kaki sejauh beberapa kilometer melewati hutan kecil 🌳 dan semak belukar.  
+        Perjalanan menuju tebing sendiri sudah merupakan bagian dari petualangan yang seru.
+      </p></b></i>
+    </section>
+
+    <section class="intro">
+      <h2>Akses dan Transportasi</h2>
+      <p><b><i>
+        Transportasi umum tidak tersedia langsung menuju lokasi, sehingga pengunjung biasanya menggunakan kendaraan pribadi atau motor hingga titik terakhir.  
+        Dari sana, perjalanan dilanjutkan dengan berjalan kaki. Meskipun rutenya tidak mudah, keindahan alam sepanjang perjalanan membuat rasa lelah menjadi terbayar .
+      </p></b></i>
+    </section>
+
+    <section class="intro">
+      <h2>Peta Lokasi</h2>
+      <p><b>Berikut perkiraan peta lokasi Tebing Batu Hideung:</p></b>
+      <div class="map-container">
+        <iframe 
+         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.893457932566!2d105.62198457561757!3d-6.535137693457592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e43b700424601b7%3A0xe6b3a8ab37895d39!2sTebing%20Batu%20Hideung!5e0!3m2!1sen!2sid!4v1758449100051!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          width="100%" 
+          height="350" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <audio autoplay id="bgm" src="audio/video6233470668738928900.mp3" loop></audio>
+
+  <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const bgm = document.getElementById("bgm");
+      
+        document.body.addEventListener("click", () => {
+          bgm.muted = false; // unmute saat klik
+          bgm.play().then(() => {
+            console.log("Musik berhasil diputar!");
+          }).catch((err) => {
+            console.error("Gagal play:", err);
+          });
+        }, { once: true });
+      });
+      </script>
+
+  <footer>
+    <p>© 2025 Anggota Muda Mapala Benteng Alam angkatan Tebing Kabut</p>
+  </footer>
+</body>
+</html>

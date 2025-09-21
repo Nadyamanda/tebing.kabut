@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Foto - Batu Hideung</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Dokumentasi Kegiatan ⋆｡ﾟ☁︎｡⋆𓂃 ོ☼𓂃</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="detail.html">Detail</a></li>
+        <li><a href="lokasi.html">Lokasi</a></li>
+        <li><a href="foto.html" class="active">Foto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section>
+      <h2>Dokumentasi Kegiatan ˙✧˖°📷 ༘ ⋆｡˚𓇼🫧</h2>
+
+      <div class="gallery">
+        <img src="image/tebing.jpg" alt="Tebing Batu Hideung">
+        <img src="image/manjat.jpg" alt="Panjat Tebing">
+        <img src="image/dokum1.jpg" alt="Pantai sekitar">
+        <img src="image/dokum2.jpg" alt="Vegetasi sekitar">
+        <img src="image/tebing.jpg" alt="Tim pemanjat">
+        <img src="image/manjat2.jpg" alt="Ekspedisi">
+        <img src="image/pantai.jpg" alt="Ekspedisi">
+        <img src="image/pantai2.jpg" alt="Ekspedisi">
+        <img src="image/dokum3.jpg" alt="Ekspedisi">
+        <img src="image/rekan.jpg" alt="Ekspedisi">
+        <img src="image/manjat.jpg" alt="Panjat Tebing">
+        <img src="image/tebing.jpg" alt="Tebing Batu Hideung">
+      </div>
+      </div>
+    </section>
+  </main>
+
+<br><br><br>
+
+<audio autoplay id="bgm" src="audio/video6233470668738928900.mp3" loop></audio>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const bgm = document.getElementById("bgm");
+    
+      document.body.addEventListener("click", () => {
+        bgm.muted = false; // unmute saat klik
+        bgm.play().then(() => {
+          console.log("Musik berhasil diputar!");
+        }).catch((err) => {
+          console.error("Gagal play:", err);
+        });
+      }, { once: true });
+    });
+    </script>
+
+  <footer>
+    <p>© 2025 Anggota Muda Mapala Benteng Alam angkatan Tebing Kabut</p>
+  </footer>
+</body>
+</html>
